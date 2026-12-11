@@ -540,7 +540,7 @@ through `r245 <http://sourceforge.net/p/bacpypes/code/245>`_.
   excessively hackish.
   `r241 <http://sourceforge.net/p/bacpypes/code/241>`_
 
-* Apparently there should not be a dependancy on ``setuptools`` for developers that 
+* Apparently there should not be a dependency on ``setuptools`` for developers that 
   want to install the library without it.  In revision `r227 <http://sourceforge.net/p/bacpypes/code/227>`_
   I changed the setup.py file, but that broke the release script.  I'm not 
   completely sure this is correct, but it seems to work.
